@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="ja">
-
 <head>
   <meta charset="UTF-8" />
   <title>すなばカフェ</title>
@@ -12,17 +11,13 @@
     ===================== */
     :root {
       --bg-color: #faf7f2;
-      /* 生成り */
       --main-color: #6b4b3e;
-      /* コーヒー色 */
       --accent-color: #b08c6f;
-      /* ミルクコーヒー */
     }
 
     html {
       scroll-behavior: smooth;
     }
-
 
     body {
       margin: 0;
@@ -37,6 +32,12 @@
       display: block;
     }
 
+    section {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
     h2 {
       font-size: 32px;
       font-weight: 500;
@@ -46,50 +47,32 @@
       padding-bottom: 10px;
     }
 
-    @media (max-width: 768px) {
-      h2 {
-        font-size: 24px;
-      }
-    }
-
-
-
-
-    section {
-      max-width: 1000px;
-      margin: 60px auto;
-      padding: 0 20px;
-    }
-
     /* =====================
        ヘッダー
     ===================== */
     header {
-      background-color: #6b4b3e;
+      background-color: var(--main-color);
       color: #fff;
       text-align: center;
       padding: 80px 20px;
-      /* ← 上下を広く */
       border-bottom: 3px solid #cbb8a6;
     }
-
 
     header h1 {
       margin: 0;
       font-size: 40px;
-      letter-spacing: 4px
+      letter-spacing: 4px;
     }
 
     header p {
       margin-top: 20px;
-      /* ← 余白を広げる */
       font-size: 18px;
       opacity: 0.9;
     }
 
     /* =====================
-   ナビゲーション
-===================== */
+       ナビゲーション
+    ===================== */
     .global-nav {
       background-color: #faf7f2;
       border-bottom: 1px solid #e0d6c9;
@@ -112,179 +95,7 @@
       color: var(--main-color);
       font-size: 16px;
       letter-spacing: 0.15em;
-      transition: color 0.3s ease;
     }
-
-    .global-nav a:hover {
-      color: var(--accent-color);
-    }
-
-    /* スマホ */
-    @media (max-width: 768px) {
-      .global-nav ul {
-        gap: 24px;
-      }
-
-      .global-nav a {
-        font-size: 14px;
-      }
-    }
-
-
-
-    /* =====================
-       店の紹介
-    ===================== */
-    .intro {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
-      align-items: center;
-    }
-
-    .intro-text {
-      font-size: 18px;
-      line-height: 2;
-    }
-
-    .intro-image {
-      background-color: #f0ebe5;
-      padding: 10px;
-    }
-
-<!DOCTYPE html>
-<html lang="ja">
-
-<head>
-  <meta charset="UTF-8" />
-  <title>すなばカフェ</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <style>
-    /* =====================
-       基本設定
-    ===================== */
-    :root {
-      --bg-color: #faf7f2;
-      /* 生成り */
-      --main-color: #6b4b3e;
-      /* コーヒー色 */
-      --accent-color: #b08c6f;
-      /* ミルクコーヒー */
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-
-    body {
-      margin: 0;
-      font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif;
-      background-color: var(--bg-color);
-      color: var(--main-color);
-      line-height: 1.8;
-    }
-
-    img {
-      max-width: 100%;
-      display: block;
-    }
-
-    h2 {
-      font-size: 32px;
-      font-weight: 500;
-      letter-spacing: 0.15em;
-      margin-bottom: 32px;
-      border-bottom: 1px solid var(--accent-color);
-      padding-bottom: 10px;
-    }
-
-    @media (max-width: 768px) {
-      h2 {
-        font-size: 24px;
-      }
-    }
-
-
-
-
-    section {
-      max-width: 1000px;
-      margin: 60px auto;
-      padding: 0 20px;
-    }
-
-    /* =====================
-       ヘッダー
-    ===================== */
-    header {
-      background-color: #6b4b3e;
-      color: #fff;
-      text-align: center;
-      padding: 80px 20px;
-      /* ← 上下を広く */
-      border-bottom: 3px solid #cbb8a6;
-    }
-
-
-    header h1 {
-      margin: 0;
-      font-size: 40px;
-      letter-spacing: 4px
-    }
-
-    header p {
-      margin-top: 20px;
-      /* ← 余白を広げる */
-      font-size: 18px;
-      opacity: 0.9;
-    }
-
-    /* =====================
-   ナビゲーション
-===================== */
-    .global-nav {
-      background-color: #faf7f2;
-      border-bottom: 1px solid #e0d6c9;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .global-nav ul {
-      display: flex;
-      justify-content: center;
-      gap: 40px;
-      list-style: none;
-      margin: 0;
-      padding: 16px 0;
-    }
-
-    .global-nav a {
-      text-decoration: none;
-      color: var(--main-color);
-      font-size: 16px;
-      letter-spacing: 0.15em;
-      transition: color 0.3s ease;
-    }
-
-    .global-nav a:hover {
-      color: var(--accent-color);
-    }
-
-    /* スマホ */
-    @media (max-width: 768px) {
-      .global-nav ul {
-        gap: 24px;
-      }
-
-      .global-nav a {
-        font-size: 14px;
-      }
-    }
-
-
 
     /* =====================
        店の紹介
@@ -315,15 +126,6 @@
       gap: 32px;
     }
 
-    .menu-name {
-      margin-top: 14px;
-      font-size: 16px;
-      letter-spacing: 0.15em;
-      text-align: center;
-      transition: color 0.3s ease;
-    }
-
-
     .menu-item {
       background: #fff;
       padding: 16px;
@@ -333,42 +135,19 @@
 
     .menu-item:hover {
       transform: translateY(-6px);
-      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
-    }
-
-    .menu-item:hover .menu-name {
-      color: #8c5a32;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.12);
     }
 
     .menu-item img {
-      width: 100%;
       aspect-ratio: 1 / 1;
       object-fit: cover;
       border-radius: 6px;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
     }
 
-    .menu-item img:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
-    }
-
-    /* =====================
-   スマホ用（768px以下）
-===================== */
-    @media screen and (max-width: 768px) {
-      .menu-grid {
-        grid-template-columns: 1fr;
-        gap: 20px;
-      }
-    }
-
-    .menu-item p {
-      margin-top: 12px;
-      font-size: 18px;
-      letter-spacing: 0.05em;
-      /* 文字間を少し広げる */
+    .menu-name {
+      margin-top: 14px;
+      text-align: center;
+      letter-spacing: 0.15em;
     }
 
     /* =====================
@@ -385,19 +164,15 @@
       line-height: 2;
     }
 
-    .info-box strong {
-      font-size: 20px;
-    }
-
-
     .map {
-      background-color: #f0ebe5;
       height: 300px;
-      /* ← 地図を少し大きく */
-      overflow: hidden;
+      background-color: #f0ebe5;
     }
 
     .map iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
       border-radius: 6px;
     }
 
@@ -405,22 +180,32 @@
        フッター
     ===================== */
     footer {
-      font-size: 16px;
       text-align: center;
-      letter-spacing: 0.1em;
+      padding: 40px 0;
+      font-size: 16px;
       color: #7a5a43;
     }
 
-    @media (max-width: 768px) {
-      footer {
-        font-size: 14px;
-      }
-    }
-
     /* =====================
-       レスポンシブ
+       スマホ対応
     ===================== */
     @media (max-width: 768px) {
+      h2 {
+        font-size: 24px;
+      }
+
+      header h1 {
+        font-size: 28px;
+      }
+
+      header p {
+        font-size: 14px;
+      }
+
+      .global-nav ul {
+        flex-direction: column;
+        gap: 12px;
+      }
 
       .intro,
       .info {
@@ -437,41 +222,11 @@
         grid-template-columns: 1fr;
       }
     }
-
-    /* ===== スマホ用（画面幅が768px以下） ===== */
-    @media screen and (max-width: 768px) {
-
-      body {
-        font-size: 16px;
-      }
-
-      /* ヘッダー文字 */
-      .hero h1 {
-        font-size: 28px;
-      }
-
-      .hero p {
-        font-size: 14px;
-      }
-
-      /* ナビメニューを縦並びに */
-      nav ul {
-        flex-direction: column;
-        gap: 12px;
-      }
-
-      /* セクション余白を少し詰める */
-      section {
-        padding: 40px 20px;
-      }
-
-    }
   </style>
 </head>
 
 <body>
 
-  <!-- ヘッダー -->
   <header>
     <h1>すなばカフェ</h1>
     <p>レトロな空間で、ゆっくり過ごすひととき</p>
@@ -485,281 +240,64 @@
     </ul>
   </nav>
 
-  <!-- 店の紹介 -->
   <section id="about">
     <h2>店の紹介</h2>
     <div class="intro">
       <div class="intro-text">
-        <p>
-          高齢のマスターが一人で切り盛りする、<br>
-          どこか懐かしい雰囲気の喫茶店です。<br>
-          時間を忘れて、ゆっくりお過ごしください。
-        </p>
+        高齢のマスターが一人で切り盛りする、<br>
+        どこか懐かしい雰囲気の喫茶店です。
       </div>
-
       <div class="intro-image">
-        <img src="images/interior.jpg" alt="店内の様子">
+        <img src="images/interior.jpg" alt="店内">
       </div>
     </div>
   </section>
 
-  <!-- メニュー -->
   <section id="menu">
     <h2>メニュー</h2>
     <div class="menu-grid">
       <div class="menu-item">
-        <img src="images/coffee.jpg" alt="オリジナルコーヒー">
+        <img src="images/coffee.jpg">
         <p class="menu-name">オリジナルコーヒー</p>
       </div>
-
       <div class="menu-item">
-        <img src="images/melon-soda.jpg" alt="クリームメロンソーダ">
+        <img src="images/melon-soda.jpg">
         <p class="menu-name">クリームメロンソーダ</p>
       </div>
-
       <div class="menu-item">
-        <img src="images/shortcake.jpg" alt="ショートケーキ">
+        <img src="images/shortcake.jpg">
         <p class="menu-name">ショートケーキ</p>
       </div>
-
       <div class="menu-item">
-        <img src="images/latte.jpg" alt="カフェラテ">
+        <img src="images/latte.jpg">
         <p class="menu-name">カフェラテ</p>
       </div>
-
       <div class="menu-item">
-        <img src="images/canele.jpg" alt="カヌレ">
+        <img src="images/canele.jpg">
         <p class="menu-name">カヌレ</p>
       </div>
     </div>
   </section>
 
-  <!-- 営業時間・アクセス -->
   <section id="info">
     <h2>営業時間・アクセス</h2>
     <div class="info">
       <div class="info-box">
-        <p><strong>営業時間</strong><br>
-          10:00 - 18:00</p>
-
-        <p><strong>定休日</strong><br>
-          月曜日</p>
-
-        <p><strong>住所</strong><br>
-          熊本県天草市ポルト</p>
+        <p><strong>営業時間</strong><br>10:00 - 18:00</p>
+        <p><strong>定休日</strong><br>月曜日</p>
+        <p><strong>住所</strong><br>熊本県天草市ポルト</p>
       </div>
-
       <div class="map">
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3366.611226933332!2d130.18675807427894!3d32.456339500307486!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x353fee545b5d0d71%3A0x738ac9674fe0c95a!2z5aSp6I2J5a6d5bO25Zu96Zqb5Lqk5rWB5Lya6aSo44Od44Or44OI!5e0!3m2!1sja!2sjp!4v1768475692559!5m2!1sja!2sjp"
-          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+        <iframe loading="lazy"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3366.611226933332!2d130.18675807427894!3d32.456339500307486">
         </iframe>
       </div>
     </div>
   </section>
 
-  <!-- フッター -->
   <footer>
     © すなばカフェ
   </footer>
 
 </body>
-
-
-</html>
-    /* =====================
-       営業時間・アクセス
-    ===================== */
-    .info {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
-    }
-
-    .info-box {
-      font-size: 17px;
-      line-height: 2;
-    }
-
-    .info-box strong {
-      font-size: 20px;
-    }
-
-
-    .map {
-      background-color: #f0ebe5;
-      height: 300px;
-      /* ← 地図を少し大きく */
-      overflow: hidden;
-    }
-
-    .map iframe {
-      border-radius: 6px;
-    }
-
-    /* =====================
-       フッター
-    ===================== */
-    footer {
-      font-size: 16px;
-      text-align: center;
-      letter-spacing: 0.1em;
-      color: #7a5a43;
-    }
-
-    @media (max-width: 768px) {
-      footer {
-        font-size: 14px;
-      }
-    }
-
-    /* =====================
-       レスポンシブ
-    ===================== */
-    @media (max-width: 768px) {
-
-      .intro,
-      .info {
-        grid-template-columns: 1fr;
-      }
-
-      .menu-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (max-width: 480px) {
-      .menu-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    /* ===== スマホ用（画面幅が768px以下） ===== */
-    @media screen and (max-width: 768px) {
-
-      body {
-        font-size: 16px;
-      }
-
-      /* ヘッダー文字 */
-      .hero h1 {
-        font-size: 28px;
-      }
-
-      .hero p {
-        font-size: 14px;
-      }
-
-      /* ナビメニューを縦並びに */
-      nav ul {
-        flex-direction: column;
-        gap: 12px;
-      }
-
-      /* セクション余白を少し詰める */
-      section {
-        padding: 40px 20px;
-      }
-
-    }
-  </style>
-</head>
-
-<body>
-
-  <!-- ヘッダー -->
-  <header>
-    <h1>すなばカフェ</h1>
-    <p>レトロな空間で、ゆっくり過ごすひととき</p>
-  </header>
-
-  <nav class="global-nav">
-    <ul>
-      <li><a href="#about">店の紹介</a></li>
-      <li><a href="#menu">メニュー</a></li>
-      <li><a href="#info">営業時間・アクセス</a></li>
-    </ul>
-  </nav>
-
-  <!-- 店の紹介 -->
-  <section id="about">
-    <h2>店の紹介</h2>
-    <div class="intro">
-      <div class="intro-text">
-        <p>
-          高齢のマスターが一人で切り盛りする、<br>
-          どこか懐かしい雰囲気の喫茶店です。<br>
-          時間を忘れて、ゆっくりお過ごしください。
-        </p>
-      </div>
-
-      <div class="intro-image">
-        <img src="images/interior.jpg" alt="店内の様子">
-      </div>
-    </div>
-  </section>
-
-  <!-- メニュー -->
-  <section id="menu">
-    <h2>メニュー</h2>
-    <div class="menu-grid">
-      <div class="menu-item">
-        <img src="images/coffee.jpg" alt="オリジナルコーヒー">
-        <p class="menu-name">オリジナルコーヒー</p>
-      </div>
-
-      <div class="menu-item">
-        <img src="images/melon-soda.jpg" alt="クリームメロンソーダ">
-        <p class="menu-name">クリームメロンソーダ</p>
-      </div>
-
-      <div class="menu-item">
-        <img src="images/shortcake.jpg" alt="ショートケーキ">
-        <p class="menu-name">ショートケーキ</p>
-      </div>
-
-      <div class="menu-item">
-        <img src="images/latte.jpg" alt="カフェラテ">
-        <p class="menu-name">カフェラテ</p>
-      </div>
-
-      <div class="menu-item">
-        <img src="images/canele.jpg" alt="カヌレ">
-        <p class="menu-name">カヌレ</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 営業時間・アクセス -->
-  <section id="info">
-    <h2>営業時間・アクセス</h2>
-    <div class="info">
-      <div class="info-box">
-        <p><strong>営業時間</strong><br>
-          10:00 - 18:00</p>
-
-        <p><strong>定休日</strong><br>
-          月曜日</p>
-
-        <p><strong>住所</strong><br>
-          熊本県天草市ポルト</p>
-      </div>
-
-      <div class="map">
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3366.611226933332!2d130.18675807427894!3d32.456339500307486!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x353fee545b5d0d71%3A0x738ac9674fe0c95a!2z5aSp6I2J5a6d5bO25Zu96Zqb5Lqk5rWB5Lya6aSo44Od44Or44OI!5e0!3m2!1sja!2sjp!4v1768475692559!5m2!1sja!2sjp"
-          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
-        </iframe>
-      </div>
-    </div>
-  </section>
-
-  <!-- フッター -->
-  <footer>
-    © すなばカフェ
-  </footer>
-
-</body>
-
-
 </html>
